@@ -1,0 +1,1037 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Playbook comercial HYF DISTRIBUIDORA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: índice fijo a la izquierda (en celular, barra de chips arriba) + columna de lectura con conversaciones en burbujas de WhatsApp */
+:root{
+  --bg:#faf6f0; --surface:#ffffff; --sand:#f1e8dc; --ink:#3b2a24; --ink-2:#5a463e; --muted:#76635a;
+  --line:#e6d9c8; --gold:#8a6a36; --gold-soft:#f3e9d6; --blush:#f4dcd8; --blush-ink:#9b4f48;
+  --wa:#25d366; --wa-text:#146c39; --bubble-in:#ffffff; --bubble-out:#dcf8c6; --chat-bg:#efe7dc;
+  --ok:#2f7d5b; --ok-soft:#e3f1ea; --no:#a23b32; --no-soft:#f7e3e0; --warn-soft:#fbf0d6;
+  --f-display:"Bodoni Moda", "Playfair Display", Georgia, serif;
+  --f-body:"Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --r:12px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1b1411; --surface:#251c18; --sand:#2d231e; --ink:#f3ebe1; --ink-2:#dccfc2; --muted:#b3a294;
+  --line:#3d302a; --gold:#d7b77d; --gold-soft:#3a2d1c; --blush:#47292a; --blush-ink:#f0b7b0;
+  --wa-text:#5fd68e; --bubble-in:#2a201c; --bubble-out:#1e3a2b; --chat-bg:#140f0d;
+  --ok:#6cc59a; --ok-soft:#1d3329; --no:#f08a80; --no-soft:#3d2220; --warn-soft:#3a2f17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1b1411; --surface:#251c18; --sand:#2d231e; --ink:#f3ebe1; --ink-2:#dccfc2; --muted:#b3a294;
+  --line:#3d302a; --gold:#d7b77d; --gold-soft:#3a2d1c; --blush:#47292a; --blush-ink:#f0b7b0;
+  --wa-text:#5fd68e; --bubble-in:#2a201c; --bubble-out:#1e3a2b; --chat-bg:#140f0d;
+  --ok:#6cc59a; --ok-soft:#1d3329; --no:#f08a80; --no-soft:#3d2220; --warn-soft:#3a2f17; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:72px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{background:var(--bg); color:var(--ink); font-family:var(--f-body); font-size:16px; line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold); outline-offset:2px; border-radius:4px}
+
+.wrap{max-width:1180px; margin:0 auto; display:grid; grid-template-columns:240px minmax(0,1fr); gap:48px; padding-block:32px 80px}
+.toc{position:sticky; top:calc(env(safe-area-inset-top,0px) + 24px); align-self:start; max-height:calc(100vh - 48px); overflow:auto; font-size:14px}
+.toc .brand{font-family:var(--f-display); font-weight:700; font-size:20px; letter-spacing:.02em; line-height:1.2; margin-bottom:4px}
+.toc .sub{color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.08em; margin-bottom:20px}
+.toc ol{list-style:none; margin:0; padding:0; display:grid; gap:2px}
+.toc a{display:flex; gap:10px; padding:7px 10px; border-radius:8px; text-decoration:none; color:var(--ink-2)}
+.toc a:hover{background:var(--sand); color:var(--ink)}
+.toc a span{color:var(--gold); font-variant-numeric:tabular-nums; min-width:1.4em; font-weight:700}
+.toc .grp{margin:14px 10px 4px; font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted)}
+.namebox{margin-top:22px; padding:14px; background:var(--gold-soft); border-radius:var(--r); font-size:13px}
+.namebox label{display:block; font-weight:700; margin-bottom:6px}
+.namebox input{width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--surface); color:var(--ink); font:inherit}
+.namebox p{margin:6px 0 0; color:var(--muted)}
+
+main{min-width:0}
+section{padding-block:28px; border-top:1px solid var(--line)}
+section:first-of-type{border-top:0; padding-top:0}
+.eyebrow{font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:var(--gold); font-weight:700}
+h1,h2,h3{font-family:var(--f-display); font-weight:700; line-height:1.15; text-wrap:balance; margin:0}
+h1{font-size:clamp(34px,5.2vw,56px); margin:8px 0 14px}
+h2{font-size:clamp(26px,3.4vw,36px); margin:6px 0 12px}
+h3{font-size:22px; margin:28px 0 8px}
+h4{font-size:15px; margin:18px 0 6px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-2)}
+p{margin:0 0 12px; max-width:68ch}
+.lead{font-size:18px; color:var(--ink-2); max-width:62ch}
+.meta{display:flex; flex-wrap:wrap; gap:8px 18px; color:var(--muted); font-size:14px; margin-top:16px}
+.small{font-size:14px; color:var(--muted)}
+ul.clean{padding-left:20px; margin:0 0 12px; max-width:68ch} ul.clean li{margin-bottom:6px}
+
+.rules{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:20px 0}
+.rule{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:16px 18px}
+.rule b{display:block; font-family:var(--f-display); font-size:19px; margin-bottom:4px}
+.rule p{font-size:14.5px; margin:0; color:var(--ink-2)}
+
+/* Mapa de etapas */
+.flow{display:grid; grid-template-columns:repeat(9,minmax(0,1fr)); gap:6px; margin:18px 0 6px; counter-reset:st}
+.flow a{display:flex; flex-direction:column; gap:4px; text-decoration:none; padding:10px 8px; border-radius:10px; background:var(--sand); font-size:12.5px; line-height:1.3; min-height:92px}
+.flow a:hover{background:var(--gold-soft)}
+.flow a b{font-family:var(--f-display); font-size:20px; color:var(--gold)}
+.flow-note{font-size:13px; color:var(--muted)}
+
+/* Tablas */
+.tbl{overflow-x:auto; margin:14px 0 18px; border:1px solid var(--line); border-radius:var(--r); background:var(--surface)}
+table{border-collapse:collapse; width:100%; font-size:14.5px}
+th,td{text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line)}
+th{background:var(--sand); font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-2)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+tr.grp-row td{background:var(--gold-soft); color:var(--gold); font-weight:800; font-size:12px; text-transform:uppercase; letter-spacing:.08em; padding:8px 12px}
+.redlist td:first-child{color:var(--no)}
+.redlist td:nth-child(2){color:var(--ok); font-weight:600}
+.check{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:16px 0 4px; padding:0; list-style:none; counter-reset:c}
+.check li{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:12px 14px 12px 46px; position:relative; font-size:14.5px}
+.check li::before{counter-increment:c; content:counter(c); position:absolute; left:14px; top:11px; width:22px; height:22px; border-radius:50%; background:var(--no-soft); color:var(--no); font-weight:800; font-size:12.5px; display:grid; place-items:center}
+@media (max-width:720px){.check{grid-template-columns:minmax(0,1fr)}}
+
+.verdict{display:inline-block; padding:2px 10px; border-radius:999px; font-size:12px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; white-space:nowrap}
+.v-ok{background:var(--ok-soft); color:var(--ok)} .v-no{background:var(--no-soft); color:var(--no)} .v-adj{background:var(--warn-soft); color:var(--gold)}
+
+/* Tarjeta de guion */
+.script{background:var(--surface); border:1px solid var(--line); border-radius:16px; margin:18px 0 22px; overflow:hidden}
+.script-h{padding:16px 18px 12px; display:grid; gap:10px}
+.script-h .t{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 12px}
+.script-h .t b{font-family:var(--f-display); font-size:20px}
+.code{font-family:ui-monospace, "Cascadia Mono", Consolas, monospace; font-size:12.5px; background:var(--sand); color:var(--ink-2); padding:2px 8px; border-radius:6px}
+.tag{font-size:12px; font-weight:700; padding:2px 9px; border-radius:999px; background:var(--blush); color:var(--blush-ink)}
+.why{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; font-size:13.5px}
+.why div{background:var(--bg); border-radius:10px; padding:9px 11px}
+.why i{display:block; font-style:normal; font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); font-weight:800; margin-bottom:2px}
+.chat{background:var(--chat-bg); padding:16px 14px 18px; display:flex; flex-direction:column; gap:10px}
+.bubble{max-width:min(560px,88%); padding:9px 12px 10px; border-radius:12px; font-size:15px; line-height:1.5; position:relative; box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.bubble.in{align-self:flex-start; background:var(--bubble-in); border-top-left-radius:4px}
+.bubble.out{align-self:flex-end; background:var(--bubble-out); border-top-right-radius:4px}
+.bubble .who{display:block; font-size:11.5px; font-weight:800; color:var(--wa-text); margin-bottom:2px; text-transform:uppercase; letter-spacing:.05em}
+.bubble.in .who{color:var(--blush-ink)}
+.bubble .txt{white-space:pre-line}
+.copy{margin-top:8px; display:inline-flex; align-items:center; gap:6px; font:700 12.5px var(--f-body); border:0; border-radius:999px; padding:5px 12px; background:var(--wa); color:#0f2a1a; cursor:pointer}
+.copy:hover{filter:brightness(.95)} .copy.done{background:var(--ink); color:var(--bg)}
+.branch{align-self:center; font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); background:var(--surface); border-radius:999px; padding:3px 12px; margin-top:4px}
+.ph{background:var(--warn-soft); color:var(--gold); border:1px dashed var(--gold); border-radius:4px; padding:0 3px; font-weight:700; font-size:.94em}
+.nm{font-weight:700}
+.avoid{padding:12px 18px 14px; font-size:14px; background:var(--no-soft); color:var(--ink)}
+.avoid b{color:var(--no)}
+
+.callout{border-radius:var(--r); padding:14px 18px; margin:16px 0; background:var(--gold-soft); font-size:15px}
+.callout.red{background:var(--no-soft)} .callout.green{background:var(--ok-soft)}
+.callout b:first-child{display:block; margin-bottom:4px}
+
+.grid2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:16px 18px; min-width:0}
+.card h4{margin-top:0}
+.pill-list{display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 10px; padding:0; list-style:none}
+.pill-list li{font-size:13px; padding:4px 10px; border-radius:999px; background:var(--sand)}
+
+.search{display:flex; gap:10px; align-items:center; margin:10px 0 4px}
+.search input{flex:1; min-width:0; padding:11px 14px; font:inherit; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink)}
+.empty{color:var(--muted); font-size:14px}
+
+.p4{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:14px 0}
+.p4 div{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:12px 14px}
+.p4 b{font-family:var(--f-display); font-size:30px; color:var(--gold); display:block; line-height:1}
+.p4 strong{display:block; margin:4px 0 2px}
+.p4 span{font-size:13.5px; color:var(--ink-2)}
+
+.sources{font-size:13.5px; color:var(--ink-2)} .sources li{margin-bottom:6px}
+footer{margin-top:30px; color:var(--muted); font-size:13px}
+
+@media (max-width:1000px){
+  .wrap{grid-template-columns:minmax(0,1fr); gap:20px; padding-top:0}
+  .toc{position:sticky; top:env(safe-area-inset-top,0px); z-index:5; background:var(--bg); max-height:none; overflow:visible; padding-block:10px; border-bottom:1px solid var(--line); margin-inline:calc(-1 * max(16px, env(safe-area-inset-left,0px)))}
+  .toc .brand,.toc .sub,.toc .grp,.namebox{display:none}
+  .toc ol{display:flex; overflow-x:auto; gap:6px; padding-inline:max(16px, env(safe-area-inset-left,0px)); scrollbar-width:none}
+  .toc a{white-space:nowrap; background:var(--sand); font-size:13px; padding:6px 12px; border-radius:999px}
+  .namebox.mobile{display:block}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow a{min-height:0}
+}
+.namebox.mobile{display:none; margin:0 0 18px}
+@media (max-width:1000px){.namebox.mobile{display:block}}
+@media (max-width:720px){
+  .rules,.why,.grid2{grid-template-columns:minmax(0,1fr)}
+  .p4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bubble{max-width:94%}
+}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Índice">
+  <div class="brand">HYF DISTRIBUIDORA</div>
+  <div class="sub">Playbook comercial · v1</div>
+  <ol>
+    <li class="grp">Base</li>
+    <li><a href="#inicio"><span>·</span>Cómo usarlo</a></li>
+    <li><a href="#metodo"><span>A</span>El método</a></li>
+    <li><a href="#video"><span>B</span>Técnica 4P</a></li>
+    <li><a href="#perfiles"><span>C</span>A quién le hablas</a></li>
+    <li class="grp">Guiones por etapa</li>
+    <li><a href="#e1"><span>1</span>Primer contacto</a></li>
+    <li><a href="#e2"><span>2</span>Confianza</a></li>
+    <li><a href="#e3"><span>3</span>Necesidades</a></li>
+    <li><a href="#e4"><span>4</span>Catálogo</a></li>
+    <li><a href="#e5"><span>5</span>Objeciones</a></li>
+    <li><a href="#e6"><span>6</span>Seguimiento</a></li>
+    <li><a href="#e7"><span>7</span>Urgencia real</a></li>
+    <li><a href="#e8"><span>8</span>Cierre</a></li>
+    <li><a href="#e9"><span>9</span>Reactivación</a></li>
+    <li class="grp">Herramientas</li>
+    <li><a href="#whatsapp"><span>D</span>WhatsApp Business</a></li>
+    <li><a href="#catalogo"><span>E</span>Catálogo digital</a></li>
+    <li><a href="#rutina"><span>F</span>Rutina y medición</a></li>
+    <li><a href="#lista-roja"><span>G</span>Lista roja</a></li>
+    <li><a href="#pendientes"><span>H</span>Datos pendientes</a></li>
+  </ol>
+  <div class="namebox">
+    <label for="closer-name">Tu nombre</label>
+    <input id="closer-name" type="text" placeholder="Ej.: Valentina" autocomplete="given-name">
+    <p>Se pone solo en todos los mensajes para que los copies firmados.</p>
+  </div>
+</nav>
+
+<main>
+<section id="inicio">
+  <div class="eyebrow">Manual de ventas por WhatsApp · Versión 1 · 26 de noviembre de 2026</div>
+  <h1>Playbook comercial HYF DISTRIBUIDORA</h1>
+  <p class="lead">Guiones de venta para quien atiende el WhatsApp, desde el primer mensaje hasta la recompra. Cada mensaje dice cuándo se usa, qué busca y qué hacer según lo que conteste la clienta. Los guiones usan las herramientas de WhatsApp Business y el catálogo de hyfdistribuidora.com.</p>
+  <div class="namebox mobile">
+    <label for="closer-name-m">Tu nombre</label>
+    <input id="closer-name-m" type="text" placeholder="Ej.: Valentina" autocomplete="given-name">
+    <p>Se pone solo en todos los mensajes.</p>
+  </div>
+  <div class="meta"><span>Para: closers de HYF DISTRIBUIDORA</span><span>Base: estrategia de marca, psicología y buyer personas aprobados (nov 2026)</span><span>Elaborado por IDEAR Marketing Digital</span></div>
+
+  <div class="rules">
+    <div class="rule"><b>Mostrar antes de pedir</b><p>Ella le cree a lo que ve: la tela en video, el paquete armado y el precio claro. Cada afirmación va con su prueba.</p></div>
+    <div class="rule"><b>Calma que vende</b><p>Para quien teme una estafa, la presión por pagar rápido es una señal de alarma. Aquí no se usa urgencia falsa ni descuentos inventados.</p></div>
+    <div class="rule"><b>Terminar en pregunta</b><p>Ningún mensaje termina en punto final si esperas respuesta. Una pregunta corta mantiene viva la conversación y evita que te deje en visto.</p></div>
+  </div>
+
+  <h4>El recorrido en 9 etapas</h4>
+  <div class="flow">
+    <a href="#e1"><b>1</b>Primer contacto</a>
+    <a href="#e2"><b>2</b>Confianza</a>
+    <a href="#e3"><b>3</b>Necesidades</a>
+    <a href="#e4"><b>4</b>Catálogo</a>
+    <a href="#e5"><b>5</b>Objeciones</a>
+    <a href="#e6"><b>6</b>Seguimiento</a>
+    <a href="#e7"><b>7</b>Urgencia real</a>
+    <a href="#e8"><b>8</b>Cierre</a>
+    <a href="#e9"><b>9</b>Reactivación</a>
+  </div>
+  <p class="flow-note">El orden no es rígido. Una clienta que ya compró salta de la 1 a la 4; una que pregunta "¿cuánto vale?" en su primer mensaje entra por la técnica de precio (sección B) y luego vuelve a la 3.</p>
+
+  <div class="callout">
+    <b>Cómo leer los guiones</b>
+    Las burbujas verdes son tus mensajes y se copian con un botón. Las blancas son respuestas probables de la clienta. Lo que está en <span class="ph">[amarillo]</span> se cambia por el dato real antes de enviar. Si la clienta escribe de "usted", respóndele de usted.
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="eyebrow">A · Investigación</div>
+  <h2>El método: qué funciona y por qué</h2>
+  <p>Revisamos las metodologías de venta más usadas (SPIN, Sandler, Challenger, Gap Selling), la investigación sobre persuasión (Cialdini y técnicas de pasos pequeños), los estudios de conversaciones de venta y lo que ya sabemos de la compradora de HYF DISTRIBUIDORA. No hay un método mágico: los estudios comparativos muestran que importa más aplicar uno con disciplina que cuál se elige. Este playbook toma de cada uno lo que sirve para vender conjuntos al por mayor por chat.</p>
+
+  <div class="tbl"><table>
+    <thead><tr><th>Principio</th><th>Qué dice la evidencia</th><th>Cómo lo aplicamos en HYF DISTRIBUIDORA</th></tr></thead>
+    <tbody>
+      <tr><td>Responder rápido</td><td>Un estudio publicado en Harvard Business Review (2011) encontró que las empresas que contactaban un interesado dentro de la primera hora tenían cerca de 7 veces más probabilidad de calificarlo que las que tardaban más.</td><td>Primera respuesta en menos de 15 minutos en horario laboral. Fuera de horario, mensaje de ausencia que dice cuándo respondes.</td></tr>
+      <tr><td>Escuchar más que hablar</td><td>Un análisis de más de 25.000 llamadas de venta (Gong, 2016) asoció la mejor conversión con vendedores que hablaban cerca del 43 % del tiempo, y con conversaciones de ida y vuelta.</td><td>En chat: mensajes cortos, una o dos ideas por mensaje, y cada uno termina en pregunta. Que ella escriba tanto como tú.</td></tr>
+      <tr><td>Preguntar antes de mostrar</td><td>SPIN (Rackham, a partir de 35.000 llamadas observadas): los vendedores con más éxito preguntan por la situación y el problema antes de presentar.</td><td>Tres preguntas cortas antes de mandar el catálogo: si revende o tiene tienda, si es su primera vez y qué le están pidiendo sus clientas.</td></tr>
+      <tr><td>Pedir permiso</td><td>Sandler propone acuerdos mutuos en cada paso: el cliente sabe qué va a pasar y acepta.</td><td>"¿Te parece si te mando primero el video de la tela?" Cada paso lo acepta ella.</td></tr>
+      <tr><td>Pasos pequeños</td><td>"Pie en la puerta" (Freedman y Fraser, 1966): quien acepta algo pequeño acepta con más facilidad el siguiente paso.</td><td>Ver la prueba, luego recibir el enlace, luego armar el paquete y luego confirmar. Nunca se pide el pago en el primer mensaje.</td></tr>
+      <tr><td>Recordar que es libre</td><td>Un metaanálisis de 42 estudios (Carpenter, 2013) encontró que decir "eres libre de aceptar o no" aumenta la aceptación.</td><td>"Si no te sirve, me dices con toda confianza." Baja la defensa de quien teme que la presionen.</td></tr>
+      <tr><td>Los 7 principios de Cialdini</td><td>Reciprocidad, compromiso, prueba social, autoridad, simpatía, escasez y unidad (este último lo agregó en 2016).</td><td>Reciprocidad: guía de tallas y prueba de tela sin pedir nada. Autoridad: 15 años de fábrica propia. Prueba social: solo revendedoras reales con permiso. Unidad: "somos mujeres que también venden". Escasez: solo la real (etapa 7).</td></tr>
+      <tr><td>Neuroventas</td><td>Es un término popular, pero buena parte de lo que se vende con ese nombre no tiene respaldo científico. Lo que sí está respaldado: la gente decide con menos esfuerzo cuando la información es fácil de procesar, y la emoción de seguridad pesa en compras con riesgo.</td><td>Precio legible en un segundo, fotos y videos antes que textos largos y un tono tranquilo. No usamos "trucos cerebrales".</td></tr>
+      <tr><td>Enseñar algo nuevo (Challenger)</td><td>El vendedor que aporta una idea útil gana credibilidad.</td><td>Solo sobre el producto y la compra: cómo se prueba la tela, cómo leer la guía de tallas o qué se repuso más esta semana. <b>Nunca consejos sobre cómo vender</b>: HYF DISTRIBUIDORA no asesora la reventa.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout green">
+    <b>La conclusión para HYF DISTRIBUIDORA</b>
+    Nuestra compradora hace una compra de negocio con miedo de persona: la cuenta es racional (cuánto paga, cuántos conjuntos) y la decisión es emocional (¿me va a llegar lo que vi?). El factor que más pesa es la confianza en que llega lo que se vio, por encima del precio. Por eso el sistema se llama <b>Compra a la vista</b>: tela en cámara, paquete y precio claros, dato real de reposición y foto del paquete antes del despacho.
+  </div>
+</section>
+
+<section id="video">
+  <div class="eyebrow">B · Técnica de precio</div>
+  <h2>Técnica 4P: cómo respondemos el precio</h2>
+
+  <h3>Qué proponemos</h3>
+  <p>Cuando una clienta nos pregunta el precio, nunca le respondemos solo con la cifra. Un número suelto no muestra el valor y casi siempre termina en visto. Por eso damos el precio "amarrado" a cuatro elementos. La técnica original trae estas cuatro P y así las aplicamos:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>P</th><th>Qué propone la técnica</th><th>Fundamento</th><th>¿La usamos?</th></tr></thead>
+    <tbody>
+      <tr><td>Precio</td><td>Decir el precio de entrada.</td><td>Claridad. Responde lo que nos preguntaron.</td><td><span class="verdict v-ok">Sí</span> Es el paso 2 de nuestra Compra a la vista: el precio claro del paquete.</td></tr>
+      <tr><td>Promoción</td><td>Mostrar un precio "normal" más alto y una promoción con fecha de vencimiento.</td><td>Anclaje (el precio "normal" hace ver barato el actual) y escasez por tiempo.</td><td><span class="verdict v-no">No</span> Nuestro precio es siempre el mismo. Inventar un precio "normal" más alto es publicidad engañosa según la Ley 1480 de 2011 (art. 30), y las condiciones de una promoción obligan a quien la anuncia (art. 33).</td></tr>
+      <tr><td>Presión</td><td>"El cupo está a punto de llenarse", "debes correr".</td><td>Escasez y miedo a perder la oportunidad.</td><td><span class="verdict v-no">No</span> Nuestra clienta teme una estafa y la presión la espanta. Es una regla de la casa: solo usamos urgencia real (etapa 7).</td></tr>
+      <tr><td>Pregunta</td><td>Cerrar con una pregunta de alternativa: "¿vienes tú o con tu equipo?"</td><td>Cierre por alternativa: la conversación sigue y el siguiente paso queda en manos de la clienta.</td><td><span class="verdict v-ok">Sí</span> Es la mejor parte de la técnica. La usamos con alternativas reales, nunca con trampa.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Ventajas y límites para HYF DISTRIBUIDORA</h3>
+  <div class="grid2">
+    <div class="card"><h4>Lo que usamos</h4><ul class="clean">
+      <li><b>Nunca damos la cifra sola.</b> A "¿cuánto vale?" respondemos con el precio y su contexto en el mismo mensaje.</li>
+      <li><b>El precio va con el paquete.</b> Decimos qué recibe: 6 surtidas, mezcla de referencias, tallas y colores.</li>
+      <li><b>El precio va con su prueba.</b> Mandamos el video de la tela o la foto de un paquete real.</li>
+      <li><b>Terminamos en pregunta.</b> Siempre con una alternativa real que la lleve al siguiente paso.</li>
+      <li><b>La tenemos lista.</b> Son cuatro pasos y están guardados como respuesta rápida <span class="code">/precio</span>.</li>
+    </ul></div>
+    <div class="card"><h4>Lo que no usamos y qué hacemos en su lugar</h4><ul class="clean">
+      <li><b>No inventamos promociones.</b> Nuestro precio es parejo para todas; en vez de rebajas, mostramos todo lo que incluye el paquete.</li>
+      <li><b>No presionamos.</b> Solo hablamos de urgencia cuando es real: referencias nuevas de la semana o unidades que de verdad se están acabando (etapa 7).</li>
+      <li><b>No le damos afán.</b> La técnica nació para vender cupos de cursos y eventos. Nosotros le vendemos a revendedoras que comparan proveedores con calma, así que les damos tiempo y hacemos seguimiento (etapa 6).</li>
+      <li><b>No la usamos para todo.</b> Las 4P resuelven la pregunta por el precio. La duda que más pesa en nuestras clientas es la confianza, y esa la respondemos con prueba y con los guiones de objeciones (etapa 5).</li>
+    </ul></div>
+  </div>
+
+  <h3>Nuestra versión: 4P a la vista</h3>
+  <p>Conservamos la estructura y cambiamos las dos P que no nos sirven por dos que le bajan el riesgo a la clienta. La usamos cada vez que nos preguntan el precio sin contexto.</p>
+  <div class="p4">
+    <div><b>P</b><strong>Precio</strong><span>Lo que paga por el paquete, claro y parejo para todas.</span></div>
+    <div><b>P</b><strong>Paquete</strong><span>Qué recibe: 6 surtidas, mezcla de referencias, tallas y colores.</span></div>
+    <div><b>P</b><strong>Prueba</strong><span>El video de la tela o la foto de un paquete real antes del despacho.</span></div>
+    <div><b>P</b><strong>Pregunta</strong><span>Una alternativa real que la lleve al siguiente paso pequeño.</span></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Respuesta a "¿cuánto vale?"</b><span class="code">/precio</span><span class="tag">Etiqueta: Calificada</span></div>
+      <div class="why"><div><i>Cuándo</i>Primer mensaje con "precio", "¿cuánto?", "info".</div><div><i>Intención</i>Dar el precio con su contexto para que el número se lea como un paquete completo y respaldado.</div><div><i>Resultado buscado</i>Que responda la pregunta y siga la conversación.</div></div></div>
+    <div class="chat">
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">Hola precio</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola! Te escribe <span class="nm">[tu nombre]</span>, de HYF DISTRIBUIDORA. Con gusto.
+El paquete de 6 conjuntos surtidos te queda en <span class="ph">[DATO REAL: precio del paquete]</span>, y es el mismo precio para todas. Puedes mezclar referencias, tallas y colores.
+Te dejo el video de la tela frente a la luz para que la veas antes de decidir 👇
+¿Lo quieres armar con lo nuevo de esta semana o prefieres ver primero todo el catálogo?</span></div>
+      <div class="branch">Si responde "lo nuevo" o "el catálogo"</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Listo. Aquí está: <span class="ph">hyfdistribuidora.com/c/nuevo?o=wa</span>
+Antes de mandártelo bien filtrado, ¿compras para revender o para tu tienda?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> mandar solo la cifra ("$xxx") o un PDF sin precio. No inventes un "precio normal" más alto ni digas "solo hoy".</div>
+  </div>
+</section>
+
+<section id="perfiles">
+  <div class="eyebrow">C · Buyer personas</div>
+  <h2>A quién le hablas</h2>
+  <p>Son los perfiles aprobados en la estrategia. No necesitas memorizarlos: en la etapa 3 las preguntas de diagnóstico te dicen cuál es. Ponle la etiqueta del perfil en WhatsApp Business para medir cuál compra más.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Perfil</th><th>Cómo la reconoces</th><th>Qué la mueve</th><th>Qué le muestras primero</th><th>Cuidado con</th></tr></thead>
+    <tbody>
+      <tr><td>P1 · La mamá que quiere su propia plata sin arriesgar la de la casa</td><td>Primera vez, muchas preguntas, pregunta por contraentrega, escribe de noche.</td><td>Tranquilidad y familia.</td><td>Fábrica y familia, video de tela, empezar con 6 surtidas.</td><td>Empujarle un pedido grande. Prometer que "se vende solo".</td></tr>
+      <tr><td>P2 · La empleada que quiere vender entre sus compañeras</td><td>Trabaja, quiere un ingreso propio y desconfía de todas.</td><td>Independencia.</td><td>"Tú armas tu surtido" y la prueba de tela.</td><td>Hablarle de "emprender" o de "libertad financiera".</td></tr>
+      <tr><td>P3 · La revendedora a la que su proveedor le quedó mal</td><td>Ya vende. Pregunta fechas, stock y si cumplen.</td><td>Tranquilidad y quedar bien con su clientela.</td><td>Foto del paquete antes del despacho y fecha real.</td><td>Hablar mal de otros proveedores.</td></tr>
+      <tr><td>P4 · La que vende por estados de WhatsApp</td><td>"¿Qué llegó nuevo?". Repone seguido.</td><td>Aceptación: tener algo nuevo para sus clientas.</td><td>Lo nuevo de la semana y lo que más se repuso.</td><td>Repetirle lo que ya sabe.</td></tr>
+      <tr><td>P5 · La dueña de boutique de otra ciudad</td><td>Escribe de usted. Pide escalas, factura y stock.</td><td>Ahorro y orden.</td><td>Condiciones por escrito, stock por referencia.</td><td>Respuestas vagas. Prometer escalas que no existen.</td></tr>
+      <tr><td>P6 · La que vio el conjunto y quiere uno</td><td>"¿Venden por unidad?"</td><td>La prenda.</td><td>Cómo armar 6 surtidas (con amigas o familia).</td><td>Presionarla. Si no le sirve, se despide con amabilidad.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">P7 (compradora de cadenas y grandes superficies) no se atiende con estos guiones: escríbele de usted, pide sus datos y pasa la conversación a la dirección de HYF DISTRIBUIDORA.</p>
+</section>
+
+<!-- ETAPA 1 -->
+<section id="e1">
+  <div class="eyebrow">Etapa 1</div>
+  <h2>Primer contacto y apertura</h2>
+  <p>El objetivo del primer mensaje no es vender: es que ella sepa que la atiende una persona con nombre, que el precio es claro y que la conversación avanza con una sola pregunta fácil.</p>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Bienvenida desde un anuncio</b><span class="code">/hola</span><span class="tag">Etiqueta: 01 Nueva</span></div>
+      <div class="why"><div><i>Cuándo</i>Llega el mensaje automático del anuncio ("Hola, quiero ver el paquete de esta semana").</div><div><i>Intención</i>Simpatía y autoridad en dos líneas, más una pregunta que la clasifica.</div><div><i>Resultado buscado</i>Saber si revende, tiene tienda o compra para ella.</div></div></div>
+    <div class="chat">
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">Hola, quiero ver el paquete de esta semana</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola! Te escribe <span class="nm">[tu nombre]</span>, de HYF DISTRIBUIDORA. Qué bueno tenerte por acá.
+Somos una fábrica familiar en Medellín con 15 años confeccionando ropa de dama y enviamos a toda Colombia.
+Para mandarte lo correcto: ¿compras para revender o para tu tienda? ¿Y en qué ciudad estás?</span></div>
+      <div class="branch">Si dice "para revender" o "para mi tienda"</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Perfecto. Una última pregunta y te mando todo: ¿ya compras ropa al por mayor o sería tu primera vez?</span></div>
+      <div class="branch">Si dice "para mí" o "una sola"</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te cuento con claridad: vendemos en paquetes desde 6 prendas surtidas. Puedes mezclar referencias, tallas y colores. Muchas lo arman con amigas o con la familia.
+¿Quieres que te muestre cómo quedaría un paquete de 6?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> "Niñasss", "mor", "bebé". Mandar 10 fotos seguidas sin preguntar. Pedirle el número de cédula o datos de envío en este punto.</div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Pedido que llega desde el catálogo web</b><span class="code">/pedidoweb</span><span class="tag">Etiqueta: 04 Armando paquete</span></div>
+      <div class="why"><div><i>Cuándo</i>Llega un mensaje "Hola HYF DISTRIBUIDORA, quiero hacer este pedido por mayor" con la lista y el origen (#WEB, #IG, #ESTADO, #DIFUSION).</div><div><i>Intención</i>Ella ya decidió: no la devuelvas al principio. Confirmar rápido es cumplir la promesa de responder claro.</div><div><i>Resultado buscado</i>Confirmar disponibilidad y pasar al cierre (etapa 8).</div></div></div>
+    <div class="chat">
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">Hola HYF DISTRIBUIDORA, quiero hacer este pedido por mayor: … Total: 6 unidades · Origen: #IG</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola, <span class="ph">[nombre de la clienta]</span>! Te escribe <span class="nm">[tu nombre]</span>, de HYF DISTRIBUIDORA. Recibí tu pedido de 6 prendas, gracias por armarlo.
+Ya estoy revisando que todo esté disponible en las tallas y colores que elegiste. En unos minutos te confirmo.
+Mientras tanto: ¿el envío es a <span class="ph">[ciudad que escribió]</span>, a una casa o a una oficina de la transportadora?</span></div>
+      <div class="branch">Si algo está agotado</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te aviso antes de seguir: la <span class="ph">[referencia]</span> en talla <span class="ph">[talla]</span> se agotó hoy. Tengo la misma en <span class="ph">[alternativa 1]</span> o en <span class="ph">[alternativa 2]</span>. ¿Cuál prefieres?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> preguntarle otra vez "¿qué buscas?". Cambiar una talla o un color sin avisarle.</div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Mensaje de ausencia (fuera de horario)</b><span class="code">Configuración automática</span><span class="tag">Herramienta: mensaje de ausencia</span></div>
+      <div class="why"><div><i>Cuándo</i>Automático fuera del horario de atención.</div><div><i>Intención</i>Que no sienta silencio: el silencio se lee como señal de estafa.</div><div><i>Resultado buscado</i>Que espere y además empiece a mirar el catálogo.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Automático</span><span class="txt">¡Hola! Gracias por escribir a HYF DISTRIBUIDORA. En este momento estamos fuera de horario. Te respondemos <span class="ph">[DATO REAL: día y hora de atención]</span>.
+Mientras tanto, aquí está lo nuevo de la semana con precios: hyfdistribuidora.com/c/nuevo?o=wa
+Puedes armar tu paquete desde 6 prendas surtidas y enviarlo desde ahí.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ETAPA 2 -->
+<section id="e2">
+  <div class="eyebrow">Etapa 2</div>
+  <h2>Confianza y conexión</h2>
+  <p>La barrera más fuerte no es el precio: es la creencia de que "comprar ropa por redes es riesgoso". Una creencia no se quita con una frase. Se quita con pruebas repetidas: caras con nombre, fábrica real y el paquete antes de que salga.</p>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Presentar a la familia y la fábrica</b><span class="code">/familia</span><span class="tag">Perfil: P1, P2, P3</span></div>
+      <div class="why"><div><i>Cuándo</i>Es su primera compra o pregunta "¿ustedes dónde están?"</div><div><i>Intención</i>Unidad y autoridad: una familia con cara se parece más a ella que una empresa sin rostro.</div><div><i>Resultado buscado</i>Que vea el video y baje la guardia.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te cuento quiénes somos: HYF DISTRIBUIDORA es una fábrica familiar. La dirige <span class="ph">[DATO REAL: nombre de la mamá]</span> y sus hijas atendemos el WhatsApp. Llevamos 15 años en la confección de ropa de dama.
+Este es un video corto de la fábrica para que veas dónde se hace tu paquete 👇 <span class="ph">[video de la fábrica]</span>
+¿Te parece si después te mando la prueba de la tela?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> "confía en nosotras" sin prueba. "Lo cosemos con nuestras propias manos" (no es exacto). "Somos fábrica, sin intermediarios" como argumento principal: todas lo dicen.</div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>"¿Cómo sé que no es una estafa?"</b><span class="code">/confianza</span><span class="tag">Objeción de confianza</span></div>
+      <div class="why"><div><i>Cuándo</i>Pregunta directa o indirecta por seguridad ("me han robado", "¿es confiable?").</div><div><i>Intención</i>Validar el miedo, que es razonable, y responder con pruebas verificables, no con promesas.</div><div><i>Resultado buscado</i>Que elija una prueba para ver.</div></div></div>
+    <div class="chat">
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">Es que a mí ya me estafaron una vez por Instagram 😕</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te entiendo, y está muy bien que preguntes. Por eso trabajamos así: antes de que pagues, ves la tela en video, el paquete armado y el precio. Y antes de que salga tu pedido, te mando la foto de tu paquete con tus tallas y colores. Después te mando la guía de envío.
+Si quieres, te muestro una foto real de un paquete antes de despacharlo. ¿Te la mando?</span></div>
+      <div class="branch">Si sigue dudando</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Tranquila, no hay afán. Puedes mirar nuestros videos en Instagram <span class="ph">[@hyfdistribuidora]</span> y escribirme cuando quieras. Si prefieres empezar con lo mínimo, son 6 prendas. ¿Hay algo puntual que te haría sentir más segura?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> ofenderte o defenderte. Prometer garantías que no existen. Usar el "paso 4" (foto del paquete) si todavía no se hace con cada pedido.</div>
+  </div>
+</section>
+
+<!-- ETAPA 3 -->
+<section id="e3">
+  <div class="eyebrow">Etapa 3</div>
+  <h2>Identificar necesidades y motivaciones</h2>
+  <p>Tres o cuatro preguntas, de a una por mensaje. Con ellas sabes qué perfil es, qué mostrarle y qué no decirle. Preguntar primero también es una forma de respeto: le dice que no le vas a mandar cualquier cosa.</p>
+
+  <div class="tbl"><table>
+    <thead><tr><th>Pregunta</th><th>Qué te dice</th><th>Qué haces con la respuesta</th></tr></thead>
+    <tbody>
+      <tr><td>¿Compras para revender o para tu tienda?</td><td>Detal, revendedora o tienda.</td><td>Detal: guion P6. Tienda: tratamiento de usted, condiciones por escrito.</td></tr>
+      <tr><td>¿Ya compras ropa al por mayor o sería tu primera vez?</td><td>Su nivel de experiencia y de miedo.</td><td>Primera vez (P1, P2): más prueba y paso pequeño. Ya vende (P3, P4): fechas, stock y lo nuevo.</td></tr>
+      <tr><td>¿Qué te están pidiendo tus clientas últimamente?</td><td>La necesidad real de su surtido.</td><td>Filtra el catálogo por esa categoría o estilo.</td></tr>
+      <tr><td>¿Qué tallas se te mueven más?</td><td>Cómo armar el paquete.</td><td>Sugiere la mezcla de tallas, o "Agregar curva completa" en el catálogo.</td></tr>
+      <tr><td>¿Qué te hizo cambiar de proveedor? (si ya vende)</td><td>Su dolor (incumplimiento, calidad, demora).</td><td>Responde con la prueba de ese dolor. No hables mal del otro proveedor.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Diagnóstico corto</b><span class="code">/preguntas</span><span class="tag">Etiqueta: 02 Calificada + perfil</span></div>
+      <div class="why"><div><i>Cuándo</i>Después de la bienvenida, si ya sabes que revende.</div><div><i>Intención</i>Que ella hable y se sienta escuchada. Su respuesta te da las palabras para presentar después.</div><div><i>Resultado buscado</i>Una necesidad concreta: categoría, tallas o fecha.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Para mandarte lo que de verdad te sirve: ¿qué te están pidiendo tus clientas últimamente? Por ejemplo conjuntos deportivos, de lino, pijamas…</span></div>
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">Más que todo conjuntos para el gym, que sean bonitos pero que no se transparenten</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te entiendo, esa es la queja más común con los conjuntos de gimnasio. Por eso a cada referencia nueva le hacemos la prueba de tela en video, frente a la luz.
+¿Qué tallas se te mueven más: S, M, L o variado?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> mandar las 5 preguntas en un solo mensaje. Preguntar "¿cuánto quieres invertir?" (nunca usamos "invertir").</div>
+  </div>
+</section>
+
+<!-- ETAPA 4 -->
+<section id="e4">
+  <div class="eyebrow">Etapa 4</div>
+  <h2>Presentación con el catálogo digital</h2>
+  <p>Regla de tres piezas: <b>un enlace filtrado + una foto o video de prueba + una pregunta</b>. El catálogo no reemplaza la conversación; la acompaña. Usa las palabras que ella usó en la etapa 3.</p>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Enviar el catálogo filtrado</b><span class="code">/catalogo</span><span class="tag">Etiqueta: 03 Catálogo enviado</span></div>
+      <div class="why"><div><i>Cuándo</i>Ya sabes qué busca y qué tallas mueve.</div><div><i>Intención</i>Reducir el esfuerzo: un enlace que abre justo en lo que pidió, no 35 páginas.</div><div><i>Resultado buscado</i>Que entre, arme su paquete y lo envíe desde el catálogo.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Mira, te dejo directo la sección de conjuntos deportivos, con precios y tallas: <span class="ph">hyfdistribuidora.com/c/[categoría]?o=wa</span>
+Te recomiendo empezar por el <span class="ph">[producto]</span>: este es su video de tela frente a la luz 👇
+Ahí mismo puedes armar tu paquete. Abajo te va diciendo cuántas te faltan para las 6, y cuando lo envías me llega directo aquí.
+¿Lo armas tú y me lo mandas, o prefieres que te ayude a escoger tallas?</span></div>
+      <div class="branch">Si prefiere que la ayudes</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Con gusto. Para 6 surtidas en las tallas que me dijiste, una opción es: 2 S, 2 M y 2 L, en <span class="ph">[2 o 3 colores disponibles]</span>. Tú decides si lo cambias. ¿Te lo dejo así?</span></div>
+    </div>
+    <div class="avoid"><b>Evita:</b> mandar el PDF de Canva. Mandar el enlace general sin filtrar a quien ya te dijo qué busca. Decidir por ella: la sugerencia es solo de tallas y colores, nunca de "qué se vende más en su barrio".</div>
+  </div>
+
+  <h3>Cómo presentar un producto: de lo que es a lo que ella gana</h3>
+  <p>Cada producto se presenta en tres capas. La característica sola no convence; lo que convence es lo que ella ve y lo que le pasa a su clienta.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Lo que es</th><th>Lo que ella ve (prueba)</th><th>Lo que le pasa a ella</th></tr></thead>
+    <tbody>
+      <tr><td>Tela probada en cámara</td><td>Video de la tela estirada frente a la luz</td><td>"Compras sabiendo cómo es la tela."</td></tr>
+      <tr><td>Paquete surtido desde 6</td><td>Foto de un paquete armado con tallas y colores mezclados</td><td>"Pruebas qué le gusta a tu clientela sin llenarte de inventario."</td></tr>
+      <tr><td>Referencias nuevas cada semana</td><td>Sección "Lo nuevo" del catálogo</td><td>"Cada semana tienes algo nuevo para ofrecer."</td></tr>
+      <tr><td>Precio del paquete en el catálogo</td><td>El precio en cada producto y el total en el pedido</td><td>"Sabes cuánto pagas antes de escribir."</td></tr>
+      <tr><td>Foto del paquete antes del despacho</td><td>La foto de su propio paquete en el chat</td><td>"Sabes qué te llega antes de que salga."</td></tr>
+      <tr><td>Guía de tallas en centímetros</td><td>Tabla de medidas de la fábrica</td><td>"Escoges la talla que le sirve a tu clienta."</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>Para la consumidora final</b>Puedes describir a quién le queda bien la prenda ("ideal para la que entrena temprano y sale directo al trabajo"). Es inspiración del producto, no consejo de venta. No digas a qué precio revenderlo ni cuánto va a ganar.</div>
+</section>
+
+<!-- ETAPA 5 -->
+<section id="e5">
+  <div class="eyebrow">Etapa 5</div>
+  <h2>Manejo de objeciones</h2>
+  <p>Método en tres tiempos: <b>validar</b> ("te entiendo"), <b>preguntar o mostrar la prueba</b> y <b>devolver la decisión</b> con una pregunta. Si no entiendes bien la objeción, pregunta antes de responder: "¿Caro comparado con qué?"</p>
+  <div class="search"><input id="obj-search" type="search" placeholder="Busca una objeción: caro, unidad, contraentrega, talla…" aria-label="Buscar objeción"></div>
+  <p class="empty" id="obj-empty" hidden>No hay una objeción con esa palabra. Prueba con otra o usa el método de tres tiempos.</p>
+
+  <div id="objections">
+  <div class="script obj" data-k="caro precio costoso hueco barato más barato competencia">
+    <div class="script-h"><div class="t"><b>"Está caro" / "En El Hueco es más barato"</b><span class="code">/caro</span></div>
+      <div class="why"><div><i>Intención</i>Entender contra qué compara y cambiar la comparación de precio a riesgo.</div><div><i>Prueba</i>Video de tela y foto del paquete.</div><div><i>Resultado</i>Que compare lo que recibe, no solo la cifra.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te entiendo, comparar es lo correcto. ¿Con qué lo estás comparando: con otra fábrica o con ropa al detal?</span></div>
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">Con otra fábrica que me lo deja más barato</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Vale. Nuestro precio es el mismo para todas y no cambia. Lo que te ofrecemos es que antes de pagar ves la tela en video y, antes de que salga, la foto de tu paquete. Así sabes exactamente qué te llega.
+Si te sirve, compara con la prueba de tela de las dos. ¿Te mando la nuestra?</span></div>
+    </div>
+    <div class="avoid"><b>No digas:</b> "te hago un descuento solo a ti", "más margen", "la otra fábrica es mala".</div>
+  </div>
+
+  <div class="script obj" data-k="unidad una sola detal por unidad mínimo 6">
+    <div class="script-h"><div class="t"><b>"¿Venden por unidad?"</b><span class="code">/unidad</span><span class="tag">Perfil P6 · Etiqueta: Detal</span></div>
+      <div class="why"><div><i>Intención</i>Decir el mínimo con claridad y mostrar que 6 surtidas es fácil de completar.</div><div><i>Prueba</i>Foto de un paquete surtido.</div><div><i>Resultado</i>Que arme 6 o se despida contenta.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te cuento con claridad: vendemos desde 6 prendas surtidas. Puedes mezclar referencias, tallas y colores, por ejemplo 3 conjuntos y 3 pijamas.
+Muchas lo arman con amigas, hermanas o compañeras del trabajo. ¿Quieres que te muestre cómo quedaría?</span></div>
+      <div class="branch">Si dice que no</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Entiendo, gracias por escribirnos. Si más adelante quieres armar un paquete, aquí estoy. ¡Que tengas un lindo día!</span></div>
+    </div>
+  </div>
+
+  <div class="script obj" data-k="contraentrega pago pagar contra entrega nequi transferencia">
+    <div class="script-h"><div class="t"><b>"¿Hacen contraentrega?" / "¿Cómo se paga?"</b><span class="code">/pago</span></div>
+      <div class="why"><div><i>Intención</i>Dar la política real, por escrito y completa.</div><div><i>Prueba</i>Política de pagos y envíos escrita.</div><div><i>Resultado</i>Que no quede ninguna duda sobre el pago.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Claro, te explico. Puedes pagar por <span class="ph">[DATO REAL: medios de pago]</span>. <span class="ph">[DATO REAL: si hay contraentrega y en qué condiciones]</span>.
+Cuando confirmes el pago, te mando la foto de tu paquete armado y, al despacharlo, la guía. ¿Cuál medio te queda más fácil?</span></div>
+    </div>
+    <div class="avoid"><b>No inventes</b> una forma de pago o una garantía que no existe. Si no sabes, di: "Déjame confirmarlo y te respondo en unos minutos".</div>
+  </div>
+
+  <div class="script obj" data-k="llega no llega confianza estafa seguro">
+    <div class="script-h"><div class="t"><b>"¿Y cómo sé que sí me llega?"</b><span class="code">/foto</span></div>
+      <div class="why"><div><i>Intención</i>Responder al miedo número uno con el proceso, paso a paso.</div><div><i>Prueba</i>Foto real de un paquete con su guía (con permiso de esa clienta).</div><div><i>Resultado</i>Tranquilidad.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te explico cómo funciona: 1) Me confirmas el pedido. 2) Antes de despacharlo te mando la foto de tu paquete armado. 3) Al salir, te mando la guía de la transportadora para que lo rastrees.
+Así fue el de una clienta de <span class="ph">[ciudad]</span> la semana pasada 👇 ¿Tienes alguna otra duda?</span></div>
+    </div>
+  </div>
+
+  <div class="script obj" data-k="transparenta tela calidad delgada">
+    <div class="script-h"><div class="t"><b>"¿La tela transparenta?"</b><span class="code">/tela</span></div>
+      <div class="why"><div><i>Intención</i>Mostrar, no afirmar.</div><div><i>Prueba</i>Video de la prueba de la referencia.</div><div><i>Resultado</i>Que lo juzgue ella misma.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Mírala tú misma: este es el video de la <span class="ph">[referencia]</span> estirada frente a la luz, sin filtro 👇
+¿Qué te parece?</span></div>
+    </div>
+    <div class="avoid"><b>No digas:</b> "calidad certificada" o "auditada". Tampoco "no transparenta nada" si no hay video de esa referencia.</div>
+  </div>
+
+  <div class="script obj" data-k="talla tallas medidas queda grande pequeña">
+    <div class="script-h"><div class="t"><b>"¿Le queda a mi clienta?" / tallas</b><span class="code">/tallas</span></div>
+      <div class="why"><div><i>Intención</i>Reciprocidad: darle información útil antes de que la pida.</div><div><i>Prueba</i>Guía de tallas en centímetros.</div><div><i>Resultado</i>Que elija tallas con seguridad.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Esta es la guía de tallas de la fábrica, con medidas en centímetros: <span class="ph">[DATO REAL: guía de tallas]</span>
+Con las medidas de tu clienta escoges la talla exacta. ¿Quieres que revisemos juntas alguna talla?</span></div>
+    </div>
+    <div class="avoid"><b>No digas:</b> "le queda a todo el mundo".</div>
+  </div>
+
+  <div class="script obj" data-k="no lo vendo vender rotar quedarme ropa">
+    <div class="script-h"><div class="t"><b>"¿Y si no lo vendo?"</b><span class="code">/empezar</span></div>
+      <div class="why"><div><i>Intención</i>Bajar el riesgo sin prometer ventas: HYF DISTRIBUIDORA no controla la venta de ella.</div><div><i>Prueba</i>Mínimo de 6 surtidas y dato real de reposición.</div><div><i>Resultado</i>Que empiece pequeño y decida ella.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Es una duda muy normal. Por eso puedes empezar con solo 6 prendas surtidas: pruebas varias referencias y tallas sin llenarte de ropa.
+Cada semana te puedo contar qué es lo que más están reponiendo otras revendedoras, y tú decides tu surtido. ¿Empezamos con 6?</span></div>
+    </div>
+    <div class="avoid"><b>No digas:</b> "eso se vende solo", "te ayudamos a vender", "te asesoramos", "vas a ganar el doble".</div>
+  </div>
+
+  <div class="script obj" data-k="pensar lo pienso después luego más tarde">
+    <div class="script-h"><div class="t"><b>"Lo voy a pensar"</b><span class="code">/pensar</span></div>
+      <div class="why"><div><i>Intención</i>Respetar su tiempo y descubrir la duda real, sin presionar.</div><div><i>Prueba</i>Ninguna todavía: primero hay que saber qué la frena.</div><div><i>Resultado</i>Conocer la objeción escondida o acordar cuándo volver a escribirle.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Claro, tómate tu tiempo. Para no escribirte de más: ¿hay algo que te haga dudar, como el precio, la tela, el pago o las tallas? Así te mando justo esa información.</span></div>
+      <div class="branch">Si no dice nada concreto</div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Listo. ¿Te parece si te escribo el <span class="ph">[día]</span> para contarte lo nuevo de la semana? Si no te interesa, me dices con toda confianza.</span></div>
+    </div>
+  </div>
+
+  <div class="script obj" data-k="esposo pareja familia consultar preguntar">
+    <div class="script-h"><div class="t"><b>"Tengo que consultarlo con mi esposo / mi familia"</b><span class="code">/consultar</span></div>
+      <div class="why"><div><i>Intención</i>Darle lo que necesita para explicarlo en casa con claridad.</div><div><i>Prueba</i>Resumen corto del paquete.</div><div><i>Resultado</i>Que lleve la información correcta a quien decide con ella.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Me parece muy bien. Te dejo un resumen para que lo muestres:
+• 6 prendas surtidas = <span class="ph">[DATO REAL: precio del paquete]</span>
+• Envío a <span class="ph">[ciudad]</span>: <span class="ph">[DATO REAL: costo y tiempo]</span>
+• Pago: <span class="ph">[DATO REAL: medios de pago]</span>
+• Antes de despachar te mando la foto de tu paquete.
+¿Te escribo mañana para ver qué decidieron?</span></div>
+    </div>
+  </div>
+
+  <div class="script obj" data-k="descuento rebaja precio especial">
+    <div class="script-h"><div class="t"><b>"¿Me haces un descuento?"</b><span class="code">/descuento</span></div>
+      <div class="why"><div><i>Intención</i>Proteger el precio parejo: si una recibe descuento, las demás dejan de confiar.</div><div><i>Prueba</i>El precio igual en el anuncio, el catálogo y el chat.</div><div><i>Resultado</i>Que el precio se vuelva una razón de confianza.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Te entiendo. Manejamos el mismo precio para todas: así ninguna paga más que otra y sabes que no te vamos a cobrar distinto. <span class="ph">[Si existen escalas por volumen reales: "Desde X prendas el precio es Y."]</span>
+¿Te armo el paquete con las tallas que me dijiste?</span></div>
+    </div>
+  </div>
+
+  <div class="script obj" data-k="envío envio flete cuánto tarda demora despacho">
+    <div class="script-h"><div class="t"><b>"¿Cuánto vale el envío? ¿Cuánto se demora?"</b><span class="code">/envio</span></div>
+      <div class="why"><div><i>Intención</i>Claridad completa para que no haya sorpresas al final.</div><div><i>Prueba</i>Política de envío escrita.</div><div><i>Resultado</i>Que conozca el total antes de confirmar.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">A <span class="ph">[ciudad]</span> el envío cuesta <span class="ph">[DATO REAL]</span> y llega en <span class="ph">[DATO REAL: días hábiles]</span> con <span class="ph">[transportadora]</span>. Despachamos <span class="ph">[DATO REAL: días y hora de corte]</span>.
+¿Lo enviamos a tu casa o lo recoges en oficina?</span></div>
+    </div>
+  </div>
+
+  <div class="script obj" data-k="temu shein importado china">
+    <div class="script-h"><div class="t"><b>"En Temu / Shein es más barato"</b><span class="code">/temu</span></div>
+      <div class="why"><div><i>Intención</i>Cambiar la comparación hacia lo que una tienda lejana no da.</div><div><i>Prueba</i>Guía de tallas colombiana y una persona con nombre que responde.</div><div><i>Resultado</i>Que valore la cercanía y el tallaje.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Sí, allá hay precios muy bajos. La diferencia con nosotras: tallaje colombiano con medidas reales, ves la tela antes de pagar, te llega el paquete completo y si algo pasa me escribes a mí directamente.
+¿Qué es lo que más te importa para tus clientas: el precio o que la talla y la tela les queden bien?</span></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ETAPA 6 -->
+<section id="e6">
+  <div class="eyebrow">Etapa 6</div>
+  <h2>Seguimiento de clientas interesadas</h2>
+  <p>La mayoría no compra en la primera conversación: compara con varios proveedores durante días. El seguimiento debe aportar algo nuevo en cada mensaje (una prueba, una referencia, un dato). Máximo tres toques; después pasa a reactivación.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Momento</th><th>Qué envías</th><th>Etiqueta</th></tr></thead>
+    <tbody>
+      <tr><td>A las 24 horas sin respuesta</td><td>Pregunta corta y fácil de contestar.</td><td>03 Catálogo enviado</td></tr>
+      <tr><td>A los 3 días</td><td>Algo nuevo: la prueba de una referencia o lo nuevo de la semana.</td><td>03 Catálogo enviado</td></tr>
+      <tr><td>A los 7 días</td><td>Mensaje de cierre amable, recordándole que es libre de decidir.</td><td>10 Dormida</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Toque 1 · a las 24 horas</b><span class="code">/seg1</span></div>
+      <div class="why"><div><i>Intención</i>Retomar sin culpa. Una pregunta de sí o no.</div><div><i>Prueba</i>Ninguna: solo facilitar la respuesta.</div><div><i>Resultado</i>Saber si sigue interesada.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola, <span class="ph">[nombre]</span>! ¿Alcanzaste a mirar el catálogo? Si alguna referencia te gustó, dime cuál y te confirmo tallas y colores disponibles.</span></div></div>
+  </div>
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Toque 2 · a los 3 días</b><span class="code">/seg2</span></div>
+      <div class="why"><div><i>Intención</i>Reciprocidad: aportar información nueva.</div><div><i>Prueba</i>Video de tela de una referencia relacionada con lo que pidió.</div><div><i>Resultado</i>Reabrir la conversación con algo de valor.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Hola, <span class="ph">[nombre]</span>. Me acordé de ti porque me dijiste que tus clientas buscan <span class="ph">[lo que dijo]</span>. Esta semana salió la <span class="ph">[referencia]</span>, y este es su video de tela 👇
+¿Te gustaría verla en el catálogo?</span></div></div>
+  </div>
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Toque 3 · a los 7 días</b><span class="code">/seg3</span></div>
+      <div class="why"><div><i>Intención</i>Dejarla libre. Paradójicamente, es el mensaje que más respuestas genera.</div><div><i>Prueba</i>Ninguna.</div><div><i>Resultado</i>Un "sí, todavía" o un "no, gracias" claro.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Hola, <span class="ph">[nombre]</span>. No quiero llenarte de mensajes. ¿Sigues buscando proveedor de conjuntos o lo dejamos para más adelante? Cualquiera de las dos está bien, solo para saber.</span></div></div>
+  </div>
+  <div class="callout red"><b>Nunca en seguimiento</b>"¿Ya te decidiste?", "¿Sigues ahí?", "Te estoy esperando", ni mensajes diarios. Tampoco "¿ya vendiste?" en la posventa.</div>
+</section>
+
+<!-- ETAPA 7 -->
+<section id="e7">
+  <div class="eyebrow">Etapa 7</div>
+  <h2>Urgencia real y motivación de compra</h2>
+  <p>En HYF DISTRIBUIDORA la urgencia solo se usa si es verdad y se puede comprobar ese mismo día. Para esta compradora, la urgencia inventada parece estafa. La urgencia real funciona porque es información útil: le ayuda a decidir a tiempo.</p>
+  <div class="grid2">
+    <div class="card"><h4>Permitido (con el dato del día)</h4><ul class="clean">
+      <li>La referencia nueva de la semana.</li>
+      <li>Stock real por talla o color: "De la M en café quedan <span class="ph">[número real]</span>".</li>
+      <li>La hora de corte real del despacho: "Si confirmas antes de las <span class="ph">[hora]</span>, sale hoy".</li>
+      <li>Fechas de temporada con tiempos reales: prima, regreso a clases o al gimnasio en enero, Día de la Madre.</li>
+      <li>Un cambio de precio que la marca ya anunció a todas, con fecha.</li>
+    </ul></div>
+    <div class="card"><h4>Prohibido siempre</h4><ul class="clean">
+      <li>"Solo hoy", "últimas unidades" sin el número real, "corre".</li>
+      <li>Descuentos inventados o precios "antes y ahora" ficticios.</li>
+      <li>"Otra clienta está a punto de llevárselo".</li>
+      <li>Contadores o fechas límite que se renuevan.</li>
+      <li>Asustarla con que se va a quedar atrás.</li>
+    </ul></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Stock real del día</b><span class="code">/stock</span><span class="tag">Perfil P3, P4, P5</span></div>
+      <div class="why"><div><i>Cuándo</i>Le gustó una referencia y queda poco de verdad.</div><div><i>Intención</i>Escasez real como información, sin empujar.</div><div><i>Resultado</i>Que decida a tiempo si la quiere.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Te aviso para que lo tengas en cuenta: de la <span class="ph">[referencia]</span> en talla <span class="ph">[talla]</span> quedan <span class="ph">[número real de hoy]</span> unidades. Si la quieres en tu paquete, te la aparto cuando me confirmes. Si no, no pasa nada: la próxima semana sale otra referencia. ¿Te la incluyo?</span></div></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Hora de corte del despacho</b><span class="code">/corte</span></div>
+      <div class="why"><div><i>Cuándo</i>Ya armó el paquete y está por confirmar.</div><div><i>Intención</i>Darle una razón práctica para cerrar hoy.</div><div><i>Resultado</i>Confirmación antes del corte.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Para que lo tengas presente: si confirmas antes de las <span class="ph">[DATO REAL: hora de corte]</span>, tu paquete sale hoy y te llega <span class="ph">[DATO REAL: día estimado]</span>. Si es después, sale <span class="ph">[siguiente día de despacho]</span>. ¿Cómo te queda mejor?</span></div></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Temporada (prima, Día de la Madre, enero)</b><span class="code">/temporada</span></div>
+      <div class="why"><div><i>Cuándo</i>Dos a tres semanas antes de la fecha.</div><div><i>Intención</i>Recordar un momento real en que sus clientas compran, sin prometer ventas.</div><div><i>Resultado</i>Que pida con tiempo.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Hola, <span class="ph">[nombre]</span>. Ya llegaron las referencias de temporada para <span class="ph">[fecha: diciembre / Día de la Madre]</span>. Como el envío a <span class="ph">[ciudad]</span> tarda <span class="ph">[días]</span>, te las muestro con tiempo: <span class="ph">hyfdistribuidora.com/c/nuevo?o=wa</span>
+¿Quieres que te aparte tallas?</span></div></div>
+  </div>
+</section>
+
+<!-- ETAPA 8 -->
+<section id="e8">
+  <div class="eyebrow">Etapa 8</div>
+  <h2>Cierre y confirmación del pedido</h2>
+  <p>El cierre se pide cuando ya no quedan dudas, nunca antes. Señales de compra: pregunta por el pago, por el envío a su ciudad, por la fecha de despacho o pide apartar una talla. Al pagar llega el pico de miedo; por eso después del pago nunca hay silencio.</p>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Cierre por alternativa</b><span class="code">/cierre</span><span class="tag">Etiqueta: 05 Pago pendiente</span></div>
+      <div class="why"><div><i>Cuándo</i>Ya mostró una o más señales de compra.</div><div><i>Intención</i>Compromiso y coherencia: dos opciones reales y el siguiente paso pequeño.</div><div><i>Resultado</i>Pedido confirmado.</div></div></div>
+    <div class="chat">
+      <div class="bubble in"><span class="who">Clienta</span><span class="txt">¿Y el envío a Pereira cuánto se demora?</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">A Pereira llega en <span class="ph">[DATO REAL: días]</span>. ¿Te dejo el paquete con las 6 que elegiste, o quieres cambiar alguna talla antes de confirmarlo?</span></div>
+    </div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Resumen del pedido para confirmar</b><span class="code">/resumen</span></div>
+      <div class="why"><div><i>Cuándo</i>Dijo "sí" o envió su pedido desde el catálogo.</div><div><i>Intención</i>Todo por escrito: nada de sorpresas en el total.</div><div><i>Resultado</i>Confirmación explícita y pago.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Te dejo el resumen para que lo revises:
+• <span class="ph">[referencia · color · talla · cantidad]</span>
+• Total prendas: <span class="ph">[6 o más]</span> · Paquete: <span class="ph">[DATO REAL: valor]</span>
+• Envío a <span class="ph">[ciudad]</span>: <span class="ph">[DATO REAL: valor]</span> · Total: <span class="ph">[total]</span>
+• Pago: <span class="ph">[DATO REAL: medios de pago]</span>
+• Despacho: <span class="ph">[día]</span>. Antes te mando la foto de tu paquete.
+Para el envío necesito: nombre completo, celular, dirección y ciudad. ¿Está todo bien con el resumen?</span></div></div>
+    <div class="avoid"><b>Evita:</b> pedir datos que no necesitas para el envío. Escribir datos personales de la clienta en grupos o en otras conversaciones.</div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Después del pago (pico de miedo)</b><span class="code">/pagado</span><span class="tag">Etiqueta: 06 Pagado</span></div>
+      <div class="why"><div><i>Cuándo</i>Apenas llega el comprobante.</div><div><i>Intención</i>Que sienta de inmediato que su plata está en buenas manos.</div><div><i>Resultado</i>Tranquilidad hasta el despacho.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">¡Recibido, <span class="ph">[nombre]</span>! Gracias por tu confianza. Tu pedido ya quedó en preparación.
+El <span class="ph">[día]</span> te mando la foto de tu paquete armado antes de que salga, y después la guía. Cualquier cosa, me escribes aquí.</span></div></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Foto del paquete y guía (pico de confianza)</b><span class="code">/despacho</span><span class="tag">Etiqueta: 07 Despachado</span></div>
+      <div class="why"><div><i>Cuándo</i>Antes de entregar a la transportadora y al tener la guía.</div><div><i>Intención</i>Cumplir la promesa "lo que ves es lo que te llega".</div><div><i>Resultado</i>Que confíe para la recompra.</div></div></div>
+    <div class="chat">
+      <div class="bubble out"><span class="who">Tú</span><span class="txt"><span class="ph">[nombre]</span>, esta es la foto de tu paquete armado: <span class="ph">[número]</span> prendas, con las tallas y los colores que pediste 👇 Sale hoy; apenas tenga la guía, te la mando.</span></div>
+      <div class="bubble out"><span class="who">Tú</span><span class="txt">Aquí está tu guía: <span class="ph">[número de guía]</span> de <span class="ph">[transportadora]</span>. Puedes rastrearla en <span class="ph">[enlace de la transportadora]</span>. ¿Me avisas cuando te llegue?</span></div>
+    </div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Posventa a los 7 días</b><span class="code">/7dias</span><span class="tag">Etiqueta: 08 Posventa → 09 Recompra</span></div>
+      <div class="why"><div><i>Cuándo</i>Siete días después del despacho.</div><div><i>Intención</i>Cuidar la relación y abrir la reposición, sin preguntar por sus ventas.</div><div><i>Resultado</i>Saber que llegó bien e invitar a reponer.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola, <span class="ph">[nombre]</span>! Te escribe <span class="nm">[tu nombre]</span>, de HYF DISTRIBUIDORA. ¿Te llegó todo completo?
+Esta semana salieron referencias nuevas. Si quieres reponer, te mando la prueba de tela y lo que pagas por el paquete.</span></div></div>
+  </div>
+</section>
+
+<!-- ETAPA 9 -->
+<section id="e9">
+  <div class="eyebrow">Etapa 9</div>
+  <h2>Reactivación de clientas que dejaron de responder</h2>
+  <p>Dos grupos: las que nunca compraron (etiqueta 10 Dormida) y las que compraron y no han repuesto. Reactivar es volver con algo nuevo y real, no repetir el último mensaje. Si no responde a la reactivación, se respeta: solo recibe la lista de difusión si aceptó.</p>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>No compró · a los 30 días</b><span class="code">/reactivar</span><span class="tag">Etiqueta: 10 Dormida</span></div>
+      <div class="why"><div><i>Intención</i>Volver con una novedad concreta conectada con lo que dijo.</div><div><i>Prueba</i>Referencia nueva con su video.</div><div><i>Resultado</i>Que responda o pida el catálogo.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola, <span class="ph">[nombre]</span>! Te escribe <span class="nm">[tu nombre]</span>, de HYF DISTRIBUIDORA. Hace un tiempo hablamos de <span class="ph">[lo que buscaba]</span>. Esta semana salió la <span class="ph">[referencia]</span> y pensé en ti. Este es el video de la tela 👇
+Si no es buen momento, me dices sin problema. ¿Te mando el enlace?</span></div></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Compró y no ha repuesto · 30 a 45 días</b><span class="code">/reponer</span><span class="tag">Etiqueta: 09 Recompra</span></div>
+      <div class="why"><div><i>Intención</i>Información útil sobre lo que más se repone, para que ella decida.</div><div><i>Prueba</i>Dato real de reposición.</div><div><i>Resultado</i>Segundo pedido.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">¡Hola, <span class="ph">[nombre]</span>! ¿Cómo te fue con el paquete de <span class="ph">[mes]</span>? Te cuento lo que más se repuso este mes: <span class="ph">[DATO REAL: referencias]</span>. Tú decides tu surtido.
+¿Te mando lo nuevo de la semana?</span></div></div>
+  </div>
+
+  <div class="script">
+    <div class="script-h"><div class="t"><b>Último mensaje · a los 90 días</b><span class="code">/cerrar</span></div>
+      <div class="why"><div><i>Intención</i>Cerrar la puerta con elegancia y pedir permiso para seguir en contacto.</div><div><i>Prueba</i>Ninguna.</div><div><i>Resultado</i>Permiso para la lista de difusión o un cierre claro.</div></div></div>
+    <div class="chat"><div class="bubble out"><span class="who">Tú</span><span class="txt">Hola, <span class="ph">[nombre]</span>. No quiero escribirte si ya no te interesa. ¿Te gustaría seguir recibiendo las referencias nuevas de cada semana? Si me dices que no, te saco de la lista, sin problema. Gracias por el tiempo que nos diste.</span></div></div>
+  </div>
+</section>
+
+<!-- WHATSAPP -->
+<section id="whatsapp">
+  <div class="eyebrow">D · Herramienta</div>
+  <h2>WhatsApp Business: configuración</h2>
+  <p>Todo lo de esta sección se hace en la app gratuita de WhatsApp Business, en <b>Herramientas para la empresa</b>. Los límites exactos pueden cambiar con las actualizaciones; confírmalos en la app.</p>
+
+  <h3>Etiquetas: el embudo dentro del chat</h3>
+  <p>Cada conversación lleva una etiqueta de etapa y una de perfil. A los 20 días, IDEAR revisa en qué etapa se caen las conversaciones y qué perfil compra más.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Etiqueta</th><th>Cuándo se pone</th><th>Siguiente acción</th></tr></thead>
+    <tbody>
+      <tr><td>01 Nueva</td><td>Primer mensaje.</td><td>Bienvenida en menos de 15 min.</td></tr>
+      <tr><td>02 Calificada</td><td>Ya sabes si revende, tiene tienda o es detal.</td><td>Diagnóstico y catálogo.</td></tr>
+      <tr><td>03 Catálogo enviado</td><td>Recibió el enlace o la prueba.</td><td>Seguimiento a las 24 h y a los 3 días.</td></tr>
+      <tr><td>04 Armando paquete</td><td>Está eligiendo o envió el pedido desde la web.</td><td>Confirmar disponibilidad.</td></tr>
+      <tr><td>05 Pago pendiente</td><td>Aceptó el resumen.</td><td>Recordar el pago una sola vez, con amabilidad.</td></tr>
+      <tr><td>06 Pagado</td><td>Llegó el comprobante.</td><td>Mensaje de "recibido" y fecha de la foto.</td></tr>
+      <tr><td>07 Despachado</td><td>Recibió la foto y la guía.</td><td>Posventa a los 7 días.</td></tr>
+      <tr><td>08 Posventa</td><td>Se le preguntó si llegó completo.</td><td>Invitar a reponer.</td></tr>
+      <tr><td>09 Recompra</td><td>Clienta que ya compró una vez.</td><td>Lista de difusión de los lunes.</td></tr>
+      <tr><td>10 Dormida</td><td>Tres toques sin respuesta.</td><td>Reactivación a los 30 días.</td></tr>
+      <tr><td>Detal</td><td>Quiere menos de 6.</td><td>Guion de 6 surtidas.</td></tr>
+      <tr><td>P1 a P6</td><td>Según el diagnóstico.</td><td>Medición por perfil.</td></tr>
+      <tr><td>Voz</td><td>La clienta dijo una frase textual valiosa (un miedo, una razón de compra).</td><td>Copiarla al registro para la estrategia de contenido.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Respuestas rápidas</h3>
+  <p>Se guardan en <b>Herramientas para la empresa → Respuestas rápidas</b> y se llaman escribiendo "/" en el chat. Usa los atajos de este playbook. Antes de enviar, cambia los datos en amarillo y el nombre de la clienta: un mensaje que se nota copiado pierde confianza.</p>
+  <ul class="pill-list">
+    <li>/hola</li><li>/pedidoweb</li><li>/precio</li><li>/familia</li><li>/confianza</li><li>/preguntas</li><li>/catalogo</li><li>/caro</li><li>/unidad</li><li>/pago</li><li>/foto</li><li>/tela</li><li>/tallas</li><li>/empezar</li><li>/pensar</li><li>/envio</li><li>/cierre</li><li>/resumen</li><li>/pagado</li><li>/despacho</li><li>/7dias</li><li>/reactivar</li>
+  </ul>
+
+  <h3>Mensajes automáticos</h3>
+  <div class="grid2">
+    <div class="card"><h4>Mensaje de bienvenida</h4><p class="small">Se envía la primera vez que alguien escribe o tras 14 días sin conversación.</p><p>"¡Hola! Gracias por escribir a HYF DISTRIBUIDORA, fábrica familiar con 15 años en ropa de dama. En un momento te atiende una persona del equipo. Mientras tanto, lo nuevo de la semana está aquí: hyfdistribuidora.com/c/nuevo?o=wa"</p></div>
+    <div class="card"><h4>Mensaje de ausencia</h4><p class="small">Programado fuera del horario de atención.</p><p>Usa el guion de la etapa 1. Pon el horario real: es la promesa de "responder rápido y claro".</p></div>
+  </div>
+
+  <h3>Catálogo, difusión y estados</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Herramienta</th><th>Para qué la usamos</th><th>Regla</th></tr></thead>
+    <tbody>
+      <tr><td>Catálogo web (hyfdistribuidora.com)</td><td>El catálogo principal: precios, tallas, estados "Nuevo" y "Agotado", y el pedido que llega armado al chat.</td><td>Siempre con un enlace filtrado y el código de origen <span class="code">?o=</span>.</td></tr>
+      <tr><td>Catálogo de WhatsApp Business</td><td>Vitrina corta dentro de la app con las referencias más pedidas y un enlace a la web.</td><td>Mismo precio que la web. Si no se puede mantener al día, mejor no usarlo.</td></tr>
+      <tr><td>Listas de difusión</td><td>Lo nuevo de la semana, los lunes, para clientas que aceptaron recibirlo.</td><td>Solo llegan a quien tiene guardado el número de HYF DISTRIBUIDORA. Pide permiso en la bienvenida (protección de datos, Ley 1581 de 2012). Una lista por tipo: revendedoras, tiendas, recompra.</td></tr>
+      <tr><td>Estados</td><td>Prueba de la semana, foto de un paquete antes del despacho (con permiso) y referencia nueva.</td><td>Uno o dos al día. Con el enlace <span class="code">/c/nuevo?o=estado</span>.</td></tr>
+      <tr><td>Enlace corto de WhatsApp</td><td>En la bio de Instagram y TikTok.</td><td>Con un mensaje precargado para saber de dónde llega.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- CATALOGO -->
+<section id="catalogo">
+  <div class="eyebrow">E · Herramienta</div>
+  <h2>El catálogo digital en la conversación</h2>
+  <p>El catálogo hace tres cosas que el PDF de Canva no hacía: deja el precio a la vista, permite armar el paquete solo y entrega el pedido escrito en el chat. El closer lo usa para ahorrar mensajes, no para reemplazar la atención.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Enlace</th><th>Cuándo mandarlo</th></tr></thead>
+    <tbody>
+      <tr><td><span class="code">/c/nuevo?o=wa</span></td><td>Clientas que ya compraron (P4) y lista de difusión de los lunes.</td></tr>
+      <tr><td><span class="code">/c/[categoría]?o=wa</span></td><td>Después del diagnóstico, cuando sabes qué busca.</td></tr>
+      <tr><td><span class="code">/p/[producto]?o=wa</span></td><td>Para responder por una prenda puntual, con su video de tela.</td></tr>
+      <tr><td><span class="code">/?o=wa</span></td><td>Solo si pidió "todo el catálogo".</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="card"><h4>Cuando llega un pedido de la web</h4><ul class="clean">
+      <li>Revisa el origen (#IG, #ESTADO, #DIFUSION, #WEB) y anótalo con la etiqueta.</li>
+      <li>Confirma disponibilidad en el mismo día y avisa de inmediato si algo se agotó.</li>
+      <li>Pasa directo al resumen (etapa 8). No repitas el diagnóstico.</li>
+    </ul></div>
+    <div class="card"><h4>Mantener el catálogo honesto</h4><ul class="clean">
+      <li>"Agotado" solo cuando de verdad no hay.</li>
+      <li>"Nuevo" solo para lo que llegó esa semana. Los viernes se le quita a lo anterior.</li>
+      <li>El precio del catálogo es el mismo del anuncio y del chat.</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- RUTINA -->
+<section id="rutina">
+  <div class="eyebrow">F · Disciplina</div>
+  <h2>Rutina diaria y medición</h2>
+  <div class="grid2">
+    <div class="card"><h4>Cada día</h4><ul class="clean">
+      <li>Al abrir: responder primero las etiquetas 01 Nueva y 04 Armando paquete.</li>
+      <li>Antes del corte de despacho: fotos de los paquetes del día.</li>
+      <li>Al cerrar: guías enviadas, seguimientos de 24 h y de 3 días, y etiquetas al día.</li>
+    </ul></div>
+    <div class="card"><h4>Cada semana</h4><ul class="clean">
+      <li>Lunes: lista de difusión con lo nuevo y estados de la semana.</li>
+      <li>Viernes: quitar "Nuevo" a lo anterior y anotar lo que más se repuso.</li>
+      <li>Copiar las frases con etiqueta "Voz" al registro.</li>
+    </ul></div>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Indicador</th><th>Cómo se mide</th><th>Meta inicial</th></tr></thead>
+    <tbody>
+      <tr><td>Tiempo de primera respuesta</td><td>Hora del primer mensaje frente a tu respuesta.</td><td>Menos de 15 min en horario.</td></tr>
+      <tr><td>Conversaciones que llegan a pedido</td><td>Etiqueta 06 Pagado ÷ conversaciones de revendedoras.</td><td><span class="ph">[línea base a los 20 días]</span></td></tr>
+      <tr><td>Etapa donde se cae</td><td>Cuántas se quedan en cada etiqueta.</td><td>Identificar la etapa más débil.</td></tr>
+      <tr><td>Días hasta el pago</td><td>Fecha del primer mensaje frente a la fecha del pago.</td><td><span class="ph">[línea base]</span></td></tr>
+      <tr><td>Recompra a 30 días</td><td>Clientas con etiqueta 09 que piden de nuevo.</td><td><span class="ph">[línea base]</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- LISTA ROJA -->
+<section id="lista-roja">
+  <div class="eyebrow">G · Límites de la marca</div>
+  <h2>Lista roja: lo que nunca se dice</h2>
+  <p>Cada frase de la izquierda rompe una promesa de la marca, puede meter a HYF DISTRIBUIDORA en problemas legales o con Meta, o le suena a estafa a una clienta que ya desconfía. A la derecha está cómo decir lo mismo sin ese riesgo. Están agrupadas por tema; si dudas de una frase que no aparece aquí, usa las cuatro preguntas del final.</p>
+  <div class="tbl"><table class="redlist">
+    <thead><tr><th>No se dice</th><th>Se dice</th><th>Por qué</th></tr></thead>
+    <tbody>
+      <tr class="grp-row"><td colspan="3">1 · Dinero y ganancias</td></tr>
+      <tr><td>"Invertir", "inversión", "tu inversión inicial"</td><td>"Lo que pagas por el paquete"</td><td>Sugiere un retorno que la marca no promete. Meta restringe anuncios que parecen oportunidad de inversión.</td></tr>
+      <tr><td>"Lo vendes a $90.000 y te ganas el doble"</td><td>"El paquete de 6 te queda en [precio]. El precio de venta lo decides tú."</td><td>Anclar al precio de reventa se lee como promesa de ganancia.</td></tr>
+      <tr><td>"Recuperas tu plata en una semana"</td><td>"Puedes empezar con un paquete pequeño de 6 prendas."</td><td>Nadie puede garantizar cuánto tarda ella en vender.</td></tr>
+      <tr><td>"Gana hasta $X al mes", "ingresos garantizados", "libertad financiera"</td><td>No se habla de ingresos.</td><td>Publicidad engañosa (Ley 1480) y contra las políticas de Meta.</td></tr>
+      <tr><td>"Emprende sin plata", "negocio sin riesgo"</td><td>"Empieza con 6 surtidas: mezclas referencias, tallas y colores."</td><td>Todo negocio tiene riesgo. Prometer lo contrario no es cierto.</td></tr>
+      <tr><td>"Precio de fábrica", "más margen", "sin intermediarios" como argumento principal</td><td>"El mismo precio para todas, y ves la tela antes de pagar."</td><td>Todas las fábricas lo dicen. No diferencia y suena a más de lo mismo.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">2 · Promesas después de la entrega</td></tr>
+      <tr><td>"Te ayudamos a vender", "te asesoramos", "te enseñamos a vender"</td><td>"Te mostramos antes de pagar y te llega lo que viste."</td><td>La promesa de HYF DISTRIBUIDORA termina en la entrega (decisión del cliente).</td></tr>
+      <tr><td>"No te dejamos sola", "te acompañamos en tu negocio"</td><td>"Si algo pasa con tu pedido, me escribes aquí."</td><td>El acompañamiento es sobre el pedido, no sobre su venta.</td></tr>
+      <tr><td>"Te damos el kit de venta", "te pasamos los textos para vender"</td><td>"Aquí tienes la ficha y el video de tela de cada referencia."</td><td>Es información del producto, no un servicio de ventas.</td></tr>
+      <tr><td>"Eso se vende solo", "es lo que más se vende en todas partes"</td><td>"Esta semana fue lo que más se repuso: [dato real]. Tú decides."</td><td>La marca no controla la venta de ella. Solo da datos reales.</td></tr>
+      <tr><td>"Si no lo vendes, te lo cambiamos"</td><td>"[Política real de cambios]" o nada.</td><td>Solo se promete un cambio si existe esa política por escrito.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">3 · Urgencia y escasez falsas</td></tr>
+      <tr><td>"Solo hoy", "corre", "aprovecha ya"</td><td>"El precio es el mismo todos los días."</td><td>Urgencia falsa prohibida. Para esta clienta, parece estafa.</td></tr>
+      <tr><td>"Ya casi no queda", "últimas unidades" (sin número)</td><td>"De la M en café quedan [número real de hoy]."</td><td>Solo escasez que se puede comprobar ese día.</td></tr>
+      <tr><td>"Promoción hasta el viernes" (sin promoción real)</td><td>No se dice.</td><td>Las condiciones de una promoción obligan (Ley 1480, art. 33).</td></tr>
+      <tr><td>"Antes $70.000, ahora $54.000" (si nunca costó 70.000)</td><td>"[Precio real del paquete]."</td><td>Un precio de referencia falso es publicidad engañosa.</td></tr>
+      <tr><td>"Otra clienta está preguntando por la misma"</td><td>No se dice.</td><td>Presión inventada. Si es cierto, informa el stock real.</td></tr>
+      <tr><td>"Si no confirmas hoy, pierdes el cupo"</td><td>"Si confirmas antes de las [hora real], sale hoy."</td><td>La hora de corte es real y útil. El "cupo" no existe.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">4 · Calidad y producto sin prueba</td></tr>
+      <tr><td>"Calidad certificada", "auditada", "garantizada"</td><td>"Mira la prueba de tela en este video."</td><td>Sin prueba no se afirma.</td></tr>
+      <tr><td>"No transparenta nada, 100 % garantizado"</td><td>"Mírala frente a la luz y juzga tú."</td><td>Mostrar convence más que afirmar, y no deja promesas en el aire.</td></tr>
+      <tr><td>"Le queda a todo el mundo", "es talla única para todas"</td><td>"Esta es la guía de medidas en centímetros."</td><td>Una talla que no le queda a su clienta la hace quedar mal.</td></tr>
+      <tr><td>"Es la mejor licra de Colombia"</td><td>"La tela es [composición real]."</td><td>Un superlativo sin dato no se puede comprobar.</td></tr>
+      <tr><td>"Lo cosemos nosotras con nuestras propias manos"</td><td>"Lo confeccionamos en nuestra fábrica familiar."</td><td>Lo primero no es exacto.</td></tr>
+      <tr><td>"Réplica", "tipo Nike", "estilo Adidas", "Triple AAA"</td><td>El nombre propio de la referencia: "Set Boston", "Set Retro".</td><td>Todo es confección propia. Nombrar marcas ajenas genera riesgo legal.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">5 · Confianza y prueba social</td></tr>
+      <tr><td>"Confía en mí", "somos 100 % seguros"</td><td>"Antes de que salga, te mando la foto de tu paquete."</td><td>La confianza se demuestra con hechos.</td></tr>
+      <tr><td>"+2.000 clientas", "las más vendidas de Medellín", "somos los mejores"</td><td>"15 años de fábrica propia · Envíos a toda Colombia."</td><td>Solo se usan cifras validadas.</td></tr>
+      <tr><td>Testimonios inventados o capturas de otra clienta sin su permiso</td><td>Solo revendedoras reales que autorizaron, con su nombre y ciudad.</td><td>Un testimonio falso destruye la confianza y es engañoso.</td></tr>
+      <tr><td>"Todas nos compran, ¿tú qué esperas?"</td><td>"Así le llegó el paquete a [nombre], de [ciudad]." (con permiso)</td><td>Presionar con el grupo genera culpa. Mostrar un caso real, no.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">6 · Trato y tono</td></tr>
+      <tr><td>"Niñasss", "mor", "bebé", "mija", "reina"</td><td>Su nombre, "tu clienta", "tu paquete".</td><td>Ella es una colega que vende, no una amiga de chat.</td></tr>
+      <tr><td>"Tranquila, tranquila, tranquila" en cada mensaje</td><td>Una sola vez, y luego el dato concreto.</td><td>En exceso suena maternal o condescendiente.</td></tr>
+      <tr><td>"Como ya te dije…", "¿no leíste lo que te mandé?"</td><td>"Te lo resumo de nuevo: …"</td><td>Repetir con paciencia es parte del servicio.</td></tr>
+      <tr><td>"¿Sigues ahí?", "¿Ya te decidiste?", "Te estoy esperando"</td><td>Un seguimiento que aporte algo nuevo (etapa 6).</td><td>Presiona sin dar valor.</td></tr>
+      <tr><td>"Socia", "afiliada", "únete a nuestro equipo"</td><td>"Revendedora", "tu negocio".</td><td>Suena a multinivel o a esquema de ganancias.</td></tr>
+      <tr><td>Frases en inglés: "Retro vibes", "The soft side of sporty"</td><td>Todo en español.</td><td>A su clienta no le sirve y rompe la voz paisa de la marca.</td></tr>
+      <tr><td>Audios largos, mensajes en mayúsculas o 10 fotos seguidas sin texto</td><td>Mensajes cortos de una o dos ideas, con una pregunta al final.</td><td>Cansan y no se pueden leer en un descanso del trabajo.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">7 · Competencia</td></tr>
+      <tr><td>"Esa fábrica es mala", "esos son unos estafadores"</td><td>"Compara la prueba de tela de las dos."</td><td>Hablar mal de otros resta confianza y puede ser competencia desleal.</td></tr>
+      <tr><td>"Lo de Temu es basura"</td><td>"Aquí el tallaje es colombiano y ves la tela antes de pagar."</td><td>Se gana mostrando lo propio, no atacando lo ajeno.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">8 · Precio, envío y condiciones</td></tr>
+      <tr><td>"Para ti te lo dejo en…" (precio distinto)</td><td>"Manejamos el mismo precio para todas."</td><td>Si una paga menos, las demás dejan de confiar.</td></tr>
+      <tr><td>"El envío ahí miramos", "después te digo cuánto"</td><td>"El envío a [ciudad] cuesta [valor real]. Total: [total]."</td><td>El total va claro antes de confirmar.</td></tr>
+      <tr><td>"Envío gratis" (si no lo es)</td><td>"[Condición real de envío]."</td><td>Una condición anunciada obliga a cumplirla.</td></tr>
+      <tr><td>"Llega mañana, seguro"</td><td>"Llega en [días reales] según la transportadora."</td><td>Prometer una fecha que no depende de ti rompe la palabra de familia.</td></tr>
+      <tr><td>Cambiar una talla o un color sin avisar</td><td>"Se agotó la [referencia]. Tengo [alternativa]. ¿Cuál prefieres?"</td><td>Ella debe saber antes qué le llega.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">9 · Datos personales y pagos</td></tr>
+      <tr><td>Agregarla a la lista de difusión sin preguntar</td><td>"¿Me autorizas a mandarte las referencias nuevas de cada semana?"</td><td>Protección de datos (Ley 1581 de 2012).</td></tr>
+      <tr><td>"Mándame foto de tu tarjeta" o pedir claves</td><td>Solo los medios de pago oficiales de HYF DISTRIBUIDORA.</td><td>Nunca se piden datos de tarjeta ni claves por chat.</td></tr>
+      <tr><td>Mencionar el nombre, la ciudad o el pedido de otra clienta sin su permiso</td><td>"Una clienta de [ciudad]" (sin nombre), o con autorización.</td><td>Los datos de cada clienta son privados.</td></tr>
+      <tr><td>Pedir la cédula u otros datos que no se necesitan</td><td>Solo nombre, celular, dirección y ciudad para el envío.</td><td>Pedir de más genera desconfianza.</td></tr>
+
+      <tr class="grp-row"><td colspan="3">10 · Nombre de la marca</td></tr>
+      <tr><td>"HYF", "H&amp;F", "H &amp; F Distribuidora", "Distribuidora HyF"</td><td>"HYF DISTRIBUIDORA"</td><td>Es el nombre oficial y se escribe siempre igual.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>¿Tu frase no está en la lista? Hazle estas cuatro preguntas</h3>
+  <ol class="check">
+    <li><b>¿Promete algo después de la entrega?</b> Ventas, ganancias o rotación. Si la respuesta es sí, no va.</li>
+    <li><b>¿Lo puedo comprobar hoy?</b> Un número, un stock o una fecha. Si no lo puedo comprobar, no lo digo.</li>
+    <li><b>¿La presiona o la hace sentir culpable?</b> Si no hay una razón real para decidir hoy, no la apuro.</li>
+    <li><b>¿Suena a una colega de confianza?</b> Si suena a anuncio, a coach o a amiga empalagosa, lo reescribo.</li>
+  </ol>
+</section>
+
+<!-- PENDIENTES -->
+<section id="pendientes">
+  <div class="eyebrow">H · Para completar</div>
+  <h2>Datos que el closer necesita antes de usar todos los guiones</h2>
+  <p>Mientras falten, los guiones que los usan quedan con el campo en amarillo. No se inventan: si una clienta pregunta, se responde "déjame confirmarlo".</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Dato</th><th>Guiones que lo usan</th></tr></thead>
+    <tbody>
+      <tr><td>Precio del paquete de 6 surtidas y escalas por volumen (si hay)</td><td>/precio, /caro, /descuento, /resumen</td></tr>
+      <tr><td>Medios de pago y si hay contraentrega</td><td>/pago, /consultar, /resumen</td></tr>
+      <tr><td>Costo y tiempo de envío por ciudad, transportadora, días y hora de corte</td><td>/envio, /corte, /cierre</td></tr>
+      <tr><td>Horario real de atención</td><td>Mensaje de ausencia, meta de 15 minutos</td></tr>
+      <tr><td>Guía de tallas con medidas en centímetros</td><td>/tallas</td></tr>
+      <tr><td>Video de la fábrica y nombre de la mamá (con autorización)</td><td>/familia</td></tr>
+      <tr><td>Videos de prueba de tela por referencia</td><td>/precio, /tela, /catalogo</td></tr>
+      <tr><td>Fotos de paquetes reales antes del despacho (con permiso de la clienta)</td><td>/confianza, /foto, /despacho</td></tr>
+      <tr><td>Registro semanal de lo que más se repone</td><td>/empezar, /reponer</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Fuentes</h3>
+  <ul class="sources">
+    <li>Estrategia aprobada de HYF DISTRIBUIDORA: personalidad de marca (v3), psicología del consumidor (v2), buyer personas (v3.1) y estrategia de contenidos (v3.1). IDEAR, noviembre de 2026.</li>
+    <li>Meléndez, S. "4P, Método para enfrentar la objeción más clásica del mundo en el B2C". YouTube Shorts: <a href="https://www.youtube.com/shorts/UIoklIpygZA" target="_blank" rel="noopener">youtube.com/shorts/UIoklIpygZA</a> (revisado con subtítulos el 26 nov 2026).</li>
+    <li>Oldroyd, J., McElheran, K. y Elkington, D. "The Short Life of Online Sales Leads". Harvard Business Review, marzo de 2011.</li>
+    <li>Gong Labs. Análisis de la proporción entre hablar y escuchar en 25.537 llamadas de venta: <a href="https://www.gong.io/blog/talk-to-listen-conversion-ratio" target="_blank" rel="noopener">gong.io</a>. Son datos de la propia empresa: tómalos como una referencia, no como una ley.</li>
+    <li>Rackham, N. <i>SPIN Selling</i> (1988). Resumen comparativo de metodologías: <a href="https://blog.hubspot.com/sales/6-popular-sales-methodologies-summarized" target="_blank" rel="noopener">HubSpot</a>, <a href="https://www.supered.io/guide/sales-methodologies/" target="_blank" rel="noopener">Supered</a>.</li>
+    <li>Cialdini, R. <i>Influence</i> (1984) y <i>Pre-Suasion</i> (2016, principio de unidad).</li>
+    <li>Freedman, J. y Fraser, S. (1966). Técnica del pie en la puerta. Burger, J. (1999), revisión en <i>Personality and Social Psychology Review</i>.</li>
+    <li>Carpenter, C. (2013). Metaanálisis de la técnica "pero eres libre". <i>Communication Studies</i>, 64(1).</li>
+    <li>Ley 1480 de 2011, Estatuto del Consumidor, artículos 30 (publicidad engañosa) y 33 (promociones y ofertas): <a href="https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm" target="_blank" rel="noopener">texto de la ley</a>. Ley 1581 de 2012 (protección de datos personales).</li>
+    <li>Funciones de WhatsApp Business (etiquetas, respuestas rápidas, difusión, catálogo): guías de <a href="https://trengo.com/blog/whatsapp-business-features" target="_blank" rel="noopener">Trengo</a> y <a href="https://www.privyr.com/blog/whatsapp-business-features/amp/" target="_blank" rel="noopener">Privyr</a>. Los límites se confirman en la app.</li>
+  </ul>
+  <footer>HYF DISTRIBUIDORA · Confección de familia para que tú vendas. · Playbook comercial v1, 26 de noviembre de 2026 · Elaborado por IDEAR Marketing Digital.</footer>
+</section>
+</main>
+</div>
+
+<script>
+(function(){
+  var KEY='hyf-playbook-nombre';
+  var inputs=[document.getElementById('closer-name'),document.getElementById('closer-name-m')];
+  var spans=[].slice.call(document.querySelectorAll('.nm'));
+  function apply(v){
+    var name=(v||'').trim();
+    spans.forEach(function(s){s.textContent=name||'[tu nombre]'; s.classList.toggle('ph',!name);});
+    inputs.forEach(function(i){ if(i && i.value!==v) i.value=v; });
+  }
+  var saved=''; try{saved=localStorage.getItem(KEY)||'';}catch(e){}
+  apply(saved);
+  inputs.forEach(function(i){ if(!i) return; i.addEventListener('input',function(){ apply(i.value); try{localStorage.setItem(KEY,i.value);}catch(e){} }); });
+
+  document.querySelectorAll('.bubble.out').forEach(function(b){
+    var btn=document.createElement('button'); btn.type='button'; btn.className='copy'; btn.textContent='Copiar mensaje';
+    btn.addEventListener('click',function(){
+      var txt=b.querySelector('.txt').innerText;
+      function done(){btn.textContent='Copiado'; btn.classList.add('done'); setTimeout(function(){btn.textContent='Copiar mensaje'; btn.classList.remove('done');},1800);}
+      function fallback(){ var r=document.createRange(); r.selectNodeContents(b.querySelector('.txt')); var s=getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent='Seleccionado: usa Ctrl+C'; }
+      try{ navigator.clipboard.writeText(txt).then(done,fallback); }catch(e){ fallback(); }
+    });
+    b.appendChild(document.createElement('br')); b.appendChild(btn);
+  });
+
+  var q=document.getElementById('obj-search'), cards=[].slice.call(document.querySelectorAll('.obj')), empty=document.getElementById('obj-empty');
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim()), n=0;
+    cards.forEach(function(c){ var hit=!v || norm(c.dataset.k+' '+c.querySelector('.t b').textContent).indexOf(v)>-1; c.hidden=!hit; if(hit) n++; });
+    empty.hidden=n>0;
+  });
+})();
+</script>
+
+</body></html>
